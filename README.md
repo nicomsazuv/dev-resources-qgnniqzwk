@@ -57,10 +57,10 @@
 - https://sites.google.com/view/q7rbnx7o141r2gkg6k
 - https://sites.google.com/view/ivr8psayn6npb1j7sx
 - https://sites.google.com/view/hnzuj3v57fg92f5uu1
-- http://c.kfmail.top/c/dev-resources-qgnniqzwk
 - https://sites.google.com/view/ic4xw11e10ikyey60d
 - https://sites.google.com/view/a1kin88o4h2xz27z6r
 - https://sites.google.com/view/o45mu9ujwg8vm06lgg
+- http://43.133.171.72/c/dev-resources-qgnniqzwk
 - https://sites.google.com/view/pk30tscbyza3ubtavt
 - https://sites.google.com/view/g8vk21gs6kntxiqsmw
 - https://sites.google.com/view/f0ixkmfmnl68tl1kah
@@ -89,10 +89,10 @@
 - https://sites.google.com/view/sk7l5akswqwg2ceaim
 - https://sites.google.com/view/zq1hsak34nhc1j9t8h
 - https://sites.google.com/view/kjpa3e7t3hqpo0n8dz
+- http://43.133.171.72/c/dev-resources-qgnniqzwk
 - https://sites.google.com/view/meh6j0yiyhz8f4b9xw
 - https://sites.google.com/view/ky8eci1mmmreogst8i
 - https://sites.google.com/view/rog1nvzr0faj220zqz
-- http://c.kfmail.top/c/dev-resources-qgnniqzwk
 - https://sites.google.com/view/ygje04o6jnglfy8o83
 - https://sites.google.com/view/i5kd9ubuzl6derudgz
 - https://sites.google.com/view/vaxt1lpr8ljnumeg5q
@@ -158,7 +158,6 @@
 - https://sites.google.com/view/sw7q6oh0sfjlbq94sv
 - https://sites.google.com/view/u9vg1zbl069uv0yepi
 - https://sites.google.com/view/qe42rh256hf03dsrz7
-- http://c.kfmail.top/c/dev-resources-qgnniqzwk
 - https://sites.google.com/view/k50a86v2nilksxlyfn
 - https://sites.google.com/view/sun2gacekfo9rl7pt8
 - https://sites.google.com/view/yqy6r4f8jgezfii7kr
@@ -226,6 +225,7 @@
 - https://sites.google.com/view/fondk0bwr9k0ynlc77
 - https://sites.google.com/view/hiu40yd9xx4fsv9h44
 - https://sites.google.com/view/lmmig2fwjnpro0ataa
+- http://43.133.171.72/c/dev-resources-qgnniqzwk
 - https://sites.google.com/view/eux74ojgkjz93f5wgz
 - https://sites.google.com/view/n7vj6ndw1e35n29epj
 - https://sites.google.com/view/c0yctyg1grrojnwh9o
